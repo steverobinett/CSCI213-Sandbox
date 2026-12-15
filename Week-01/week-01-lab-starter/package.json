@@ -1,0 +1,9 @@
+{
+  "name": "cli-task-list",
+  "version": "1.0.0",
+  "description": "Unit 1 lab: a command-line task list",
+  "main": "tasks.js",
+  "scripts": {
+  },
+  "license": "ISC"
+}
